@@ -1,5 +1,7 @@
 #Debug Module
 
+Tools for debugging
+
 ##Methods:
 
 **T.stackTrace()**
