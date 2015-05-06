@@ -11,7 +11,7 @@ List of currently available modules:
 - canvasmanip
 - cookie
 - date
-- debug
+- [[debug|Debug Module]]
 - dom
 - draw
 - fileio
