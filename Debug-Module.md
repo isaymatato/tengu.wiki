@@ -1,5 +1,4 @@
-#Debug Module
-
+#Debug Module<br>
 Tools for debugging
 
 ##Methods:
@@ -10,12 +9,10 @@ Returns the stack trace as an object.
 
 
 **T.lineNumber()**
-
 Returns the current line number in code.
 
 
 **T.log(msg,[msgs])**
-
 For now this just wraps console.log.  May add other features later.
 
 
