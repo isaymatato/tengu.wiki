@@ -54,3 +54,25 @@ Performs javascript's Number.toFixed on *array* of floats<br>
 *digits* (optional) are the number of digits to appear after the decimal point<br>
 Returns a string array<br>
 
+
+**T.htmlRenderPercent(value,[digits])**<br>
+Renders a floating point as an html percentage string.  
+Renders in green if positive, red if negative, black if zero.
+*digits* (int) is the optional number of digits to round to (default is 2)
+
+Example:
+```javascript
+console.log( T.htmlRenderPercent(0.87351) );
+console.log( T.htmlRenderPercent(-0.32141) );
+console.log( T.htmlRenderPercent(0) );
+console.log( T.htmlRenderPercent(0.87351,3) );
+```
+Outputs:<br>
+<span style="color: green">87.35%</span><br>
+<span style="color: red">-32.14%</span><br>
+<span style="color: black">0.00%</span><br>
+<span style="color: green">87.351%</span><br>
+
+
+**T.htmlColorString(string,[style],[color],[background])**<br>
+Returns html string with the above style,color,and background color properties.  (all optional)
