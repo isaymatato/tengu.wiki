@@ -62,3 +62,15 @@ Returns the square distance between 2 points.<br>
 
 **T.pointDis(x1, y1, x2, y2)**<br>
 Returns the distance between 2 points.<br>
+
+**T.lineIntersect1D(x1, m1, x2, m2)**<br>
+
+**T.boundlessLineIntersect2D(m1,b1,m2,b2)**<br>
+
+**T.rectIntersect2D(r1,r2)**<br>
+
+**T.bitArrayToByte(bitarray, bool_littleEndian)**<br>
+
+**T.rollmean(value,mean,influence)**<br>
+
+**T.statistics(a)**<br>
