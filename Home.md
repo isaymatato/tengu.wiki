@@ -1,0 +1,40 @@
+![Tengu JS](https://raw.github.com/isaymatato/tengu/master/assets/logo.png)
+========
+Tengu JS Documentation
+
+###Modules
+List of currently available modules:
+
+- afk
+- appcache
+- canvas
+- canvasmanip
+- cookie
+- date
+- debug
+- dom
+- draw
+- fileio
+- fingerprint
+- fps
+- fullscreen
+- geoloc
+- graph
+- gui
+- image
+- imagedata
+- math
+- namegen
+- physics
+- random
+- regression
+- sparkline
+- stream
+- string
+- tween
+- util
+- validation
+- websocket
+- webstorage
+- webworker
+- xhr
