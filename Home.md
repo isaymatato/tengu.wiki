@@ -30,7 +30,7 @@ List of currently available modules:
 - regression
 - sparkline
 - stream
-- string
+- [[string|String Module]]
 - tween
 - util
 - validation
