@@ -3,21 +3,19 @@ Tools for debugging
 
 ##Methods:
 
-**T.stackTrace()**
-
+**T.stackTrace()**<br>
 Returns the stack trace as an object.
 
 
-**T.lineNumber()**
+**T.lineNumber()**<br>
 Returns the current line number in code.
 
 
-**T.log(msg,[msgs])**
+**T.log(msg,[msgs])**<br>
 For now this just wraps console.log.  May add other features later.
 
 
-**T.logMultiple(nTimesToLog, msg)**
-
+**T.logMultiple(nTimesToLog, msg)**<br>
 Log message a fixed number of times (use in continuous loops to avoid msg spam)
 
 
@@ -27,35 +25,28 @@ for (i = 0; i < 100000000000000000000000000000000; i++) {
     T.logMultiple(5,i);
 }
 ```
-Output will be:
-0
-1
-2
-3
-4
-(then stops, instead of logging a bazillion times)
+Output will be:<br>
+0<br>
+1<br>
+2<br>
+3<br>
+4<br>
+(then stops, instead of logging a bazillion times)<br>
 
-**T.logOnce(msg,[msgs])**
-
+**T.logOnce(msg,[msgs])**<br>
 Wraps console.log.  Works similar to 'logMultiple', but only logs once
 
 
-**T.safeWrap(func, [onError], [onNotAFunc], [onFinally])**
-
-Safely wrap a function with error callbacks
-
-Set onNotAFunc to null to ignore
+**T.safeWrap(func, [onError], [onNotAFunc], [onFinally])**<br>
+Safely wrap a function with error callbacks<br>
+Set onNotAFunc to null to ignore<br>
 
 
-Basically this is a generalized error handler.  
-*func* is the function you want to wrap (required)
-
-*onError* is the error handler callback (optional)
-
-*onNotAFunc* is an error handler that is called if *func* is not a function.  (optional - set to null to ignore)
-
-*onFinally* is always called after everything (optional)
-
+Basically this is a generalized error handler.<br>
+*func* is the function you want to wrap (required)<br>
+*onError* is the error handler callback (optional)<br>
+*onNotAFunc* is an error handler that is called if *func* is not a function.  (optional - set to null to ignore)<br>
+*onFinally* is always called after everything (optional)<br>
 
 Example:
 ```javascript
