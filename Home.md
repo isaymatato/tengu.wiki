@@ -23,7 +23,7 @@ List of currently available modules:
 - gui
 - image
 - imagedata
-- math
+- [[math|Math Module]]
 - namegen
 - physics
 - random
