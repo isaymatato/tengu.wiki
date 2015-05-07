@@ -99,4 +99,12 @@ Converts an integer to an array of 0s and 1s.<br>
 Set *bool_littleEndian* to true to use little endian bit order.  Big endian is default.<br>
 <br>
 
-**T.statistics(a)**<br>
+**T.statistics(number_array)**<br>
+Provides statistics on a number array<br>
+*number_array* is an array of numbers (integers or floats).<br>
+Returns object: {<br>
+<&nbsp>mean: float, //mean of the values in *number_array*
+<&nbsp>sd: float, //standard deviation
+<&nbsp>v: float, //variance
+<&nbsp>ss: int, //sample size (length of *number_array*)
+}<br>
