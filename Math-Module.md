@@ -103,8 +103,8 @@ Set *bool_littleEndian* to true to use little endian bit order.  Big endian is d
 Provides statistics on a number array<br>
 *number_array* is an array of numbers (integers or floats).<br>
 Returns object: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mean: float, //mean of the values in *number_array*
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sd: float, //standard deviation
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v: float, //variance
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ss: int, //sample size (length of *number_array*)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mean: float, //mean of the values in *number_array*<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sd: float, //standard deviation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v: float, //variance<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ss: int, //sample size (length of *number_array*)<br>
 }<br>
