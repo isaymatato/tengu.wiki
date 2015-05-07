@@ -80,7 +80,7 @@ Returns intersection point {x:float,y:float} or null if parallel.<br>
 Returns a rolling mean.<br>
 *value* is the new value you want to fold into the mean.<br>
 *mean* is the last mean value.<br>
-*influence* is an 0<x<1 floating point used as the percentage of influence of the value to the mean.<br>
+*influence* is an 0\<x\<1 floating point used as the percentage of influence of the value to the mean.<br>
 
 Example:<br>
 T.rollmean(2,1,0.5) -> 1.5<br>
