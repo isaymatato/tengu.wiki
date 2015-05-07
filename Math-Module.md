@@ -64,13 +64,29 @@ Returns the square distance between 2 points.<br>
 Returns the distance between 2 points.<br>
 
 **T.lineIntersect1D(x1, m1, x2, m2)**<br>
+Returns true if 2 1D line segments (point,mag) intersect.<br>
+
+Example:<br>
+T.lineIntersect1D(0,10,5,20) -> true<br>
+T.lineIntersect1D(0,10,11,20) -> false<br>
+<br>
 
 **T.boundlessLineIntersect2D(m1,b1,m2,b2)**<br>
-
-**T.rectIntersect2D(r1,r2)**<br>
-
-**T.bitArrayToByte(bitarray, bool_littleEndian)**<br>
+Checks the intersection between 2 2D lines with slope *m* and y-intercept of *b*.<br>
+Returns intersection point {x:float,y:float} or null if parallel.<br>
+<br>
 
 **T.rollmean(value,mean,influence)**<br>
+Returns a rolling mean.<br>
+*value* is the new value you want to fold into the mean.<br>
+*mean* is the last mean value.<br>
+*influence* is an 0<x<1 floating point used as the percentage of influence of the value to the mean.<br>
 
+Example:<br>
+T.rollmean(2,1,0.5) -> 1.5<br>
+T.rollmean(1,2,0.25) -> 1.75<br>
+<br>
+
+**T.bitArrayToByte(bitarray, [bool_littleEndian])**<br>
+**T.byteToBitArray(byte, [bool_littleEndian])**<br>
 **T.statistics(a)**<br>
