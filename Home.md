@@ -17,7 +17,7 @@ List of currently available modules:
 - fileio
 - [[fingerprint|Fingerprint Module]]
 - fps
-- fullscreen
+- [[fullscreen|Fullscreen Module]]
 - geoloc
 - graph
 - gui
