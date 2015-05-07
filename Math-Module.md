@@ -88,5 +88,15 @@ T.rollmean(1,2,0.25) -> 1.75<br>
 <br>
 
 **T.bitArrayToByte(bitarray, [bool_littleEndian])**<br>
+Converts an array of 8 bools to a single integer.<br>
+*bitarray* is an array of 8 bools.  Accepts 0/1 or true/false.  Indexes over 8 are ignored.<br>
+Set *bool_littleEndian* to true to use little endian bit order.  Big endian is default.<br>
+<br>
+
 **T.byteToBitArray(byte, [bool_littleEndian])**<br>
+Converts an integer to an array of 0s and 1s.<br>
+*byte* is an integer with value 0\<x\<256.<br>
+Set *bool_littleEndian* to true to use little endian bit order.  Big endian is default.<br>
+<br>
+
 **T.statistics(a)**<br>
