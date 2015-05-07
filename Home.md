@@ -15,7 +15,7 @@ List of currently available modules:
 - dom
 - draw
 - fileio
-- fingerprint
+- [[fingerprint|Fingerprint Module]]
 - fps
 - fullscreen
 - geoloc
