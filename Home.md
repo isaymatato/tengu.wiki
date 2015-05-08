@@ -26,7 +26,7 @@ List of currently available modules:
 - [[math|Math Module]]
 - namegen
 - physics
-- random
+- [[random|Random Module]]
 - regression
 - sparkline
 - stream
