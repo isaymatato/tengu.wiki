@@ -8,7 +8,7 @@ Random functions with seed
 **T.uInt32(x)**<br>
 'Cast' *x* as an unsigned 32bit integer.<br>
 If x is negative it uses the absolute value of x.<br>
-Returns int.<br>
+Returns unsigned 32bit int.<br>
 <br>
 
 **T.randomSeed(x)**<br>
