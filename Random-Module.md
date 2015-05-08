@@ -5,28 +5,21 @@ Random functions with seed
 
 ##Methods:
 
-**T.tempfunc()**<br>
+**T.uInt32(x)**<br>
+'Cast' *x* as an unsigned 32bit integer.<br>
+If x is negative it uses the absolute value of x.<br>
+Returns int.<br>
+<br>
 
-/**
-     * 'Cast' number as an unsigned 32bit integer
-     * @param  {Number} x     Number to be 'cast'
-     * @return {Number}       Unsigned 32bit int
-     */
-    T.uInt32 = function(x)
+**T.randomSeed(x)**<br>
+Returns a random seed number based on JS Math.random().<br>
 
-    /**
-     * Returns a random seed number based on JS Math.random()
-     * @return {Number}       Random unsigned 32bit int
-     */
-    T.randomSeed = function()
-
-    /**
-     * Turns unsigned 32bit number into hash for use as seed value
-     * @param  {Number} key   Unsigned 32bit int - starting value
-     * @return {Number}       Unsigned 32bit int - hash value
-     */
-    T.hash = function(key) {
-        //Thomas Wang’ s 32 bit Mix Function [Wang 2000]
+**T.hash(key)**<br>
+Turns unsigned 32bit number into hash for use as seed value.<br>
+*key* is an unsigned 32 bit int. (use **T.uInt32** to cast)<br>
+Returns *hash*, also an unsigned 32 bit int.<br>
+Uses Thomas Wang’ s 32 bit Mix Function [Wang 2000]<br>
+<br>
 
     /**
      * Make a seed from uInt32 arguments (can be just one value)
