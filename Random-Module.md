@@ -16,7 +16,7 @@ Returns a random seed number based on JS Math.random().<br>
 
 **T.hash(key)**<br>
 Turns unsigned 32bit number into hash for use as seed value.<br>
-*key* is an unsigned 32 bit int. (use **T.uInt32** to cast)<br>
+*key* is an unsigned 32 bit int. (will cast automatically)<br>
 Returns *hash*, also an unsigned 32 bit int.<br>
 Uses Thomas Wang’ s 32 bit Mix Function [Wang 2000]<br>
 <br>
