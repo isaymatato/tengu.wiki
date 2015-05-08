@@ -4,20 +4,16 @@ Tools for debugging
 ##Methods:
 
 **T.stackTrace()**<br>
-Returns the stack trace as an object.
-
+Returns the stack trace as an object.<br>
 
 **T.lineNumber()**<br>
-Returns the current line number in code.
-
+Returns the current line number in code.<br>
 
 **T.log(msg,[msgs])**<br>
-For now this just wraps console.log.  May add other features later.
-
+For now this just wraps console.log.  May add other features later.<br>
 
 **T.logMultiple(nTimesToLog, msg)**<br>
-Log message a fixed number of times (use in continuous loops to avoid msg spam)
-
+Log message a fixed number of times (use in continuous loops to avoid msg spam)<br>
 
 Example:
 ```javascript
@@ -32,10 +28,10 @@ Output will be:<br>
 3<br>
 4<br>
 (then stops, instead of logging a bazillion times)<br>
+<br>
 
 **T.logOnce(msg,[msgs])**<br>
-Wraps console.log.  Works similar to 'logMultiple', but only logs once
-
+Wraps console.log.  Works similar to 'logMultiple', but only logs once.<br>
 
 **T.safeWrap(func, [onError], [onNotAFunc], [onFinally])**<br>
 Safely wrap a function with error callbacks<br>
