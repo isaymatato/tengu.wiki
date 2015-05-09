@@ -58,5 +58,27 @@ Modifies the source array.<br>
 Searches *array* for keys with value of *value*.<br>
 Returns results as new array of index values.<br>
 
+**T.searchIndexOf(array, key, value)**<br>
+Searches *array* for key with value of *value*.<br>
+Returns first index or -1.<br>
+
+**T.arrayRemoveValue(array, [value0],[value1],[...])**<br>
+First arg is array to be searched, all following args are values to be searched for.<br>
+Removes indexes from array that contain any of the listed values.<br>
+Modifies the source array, and returns the modified array.<br>
+
+**T.appendArray(a,b)**<br>
+Appends array *b* to array *a*.<br>
+Modifies and returns array *a*.<br>
+
+**T.stringReplaceAll(source,str1, str2)**<br>
+Replaces all instances of str1 with str2 in source string (returns new string).<br>
+
+**T.safeDQuoteString(str)**<br>
+Escapes double quotes from string.  Returns modified string.<br>
+
+**T.sort(array,key)**<br>
+Sorts *array* of objects by the value of each object's *key* property.<br>
+Returns sorted array in ascending order. (low to high)<br>
 
 (page in progress, more methods will be documented below...)
