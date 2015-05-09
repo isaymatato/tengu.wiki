@@ -32,7 +32,7 @@ List of currently available modules:
 - stream
 - [[string|String Module]]
 - tween
-- util
+- [[util|Utility Module]]
 - validation
 - websocket
 - webstorage
