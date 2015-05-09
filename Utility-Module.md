@@ -46,4 +46,17 @@ Returns true if x is a number and has not decimal (fractional value).<br>
 Shuffles an array and returns shuffled array.<br>
 Modifies the source array.<br>
 
+**T.randArrayValue(array, [randomFunction])**<br>
+Returns a random item from an array.<br>
+*randomFunction* is an optional random function that should return a 0\<x\<1 float.<br>
+
+**T.indexObjArray(array)**<br>
+Sets array[i].index to i, and returns the array.<br>
+Modifies the source array.<br>
+
+**T.search(array, key, value)**<br>
+Searches *array* for keys with value of *value*.<br>
+Returns results as new array of index values.<br>
+
+
 (page in progress, more methods will be documented below...)
