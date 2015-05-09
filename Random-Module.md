@@ -1,7 +1,5 @@
 #Random Module<br>
-Random functions with seed
-
-(this page is a work in progress, needs to be cleaned up)
+Pseudo random number generator
 
 ##Methods:
 
