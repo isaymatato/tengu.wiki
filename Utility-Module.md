@@ -61,4 +61,15 @@ Escapes double quotes from string.  Returns modified string.<br>
 Sorts *array* of objects by the value of each object's *key* property.<br>
 Returns sorted array in ascending order. (low to high)<br>
 
+**T.reverseKeyValue(o)**<br>
+Returns object with the keys/indexes reversed o[x]=y->o[y]=x.<br>
+*o* can be an object or an array.<br>
+Does not modify original object/array.<br>
+
+**T.zeroArray(n)**<br>
+Returns an array of zeroes with length *n*.<br>
+
+**T.emptyStringArray(n)**<br>
+Returns an *n* length array of empty strings.<br>
+
 (page in progress, more methods will be documented below...)
