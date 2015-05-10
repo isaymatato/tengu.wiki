@@ -31,6 +31,7 @@ List of currently available modules:
 - sparkline
 - stream
 - [[string|String Module]]
+- [[typecheck|Typecheck Module]]
 - tween
 - [[util|Utility Module]]
 - validation
