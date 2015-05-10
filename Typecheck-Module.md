@@ -23,4 +23,4 @@ Returns true if x is a number.<br>
 Returns false if x is NaN or null.<br>
 
 **T.isInt(x)**<br>
-Returns true if x is a number and has not decimal (fractional value).<br>
+Returns true if x is a number and has no decimal (fractional value).<br>
