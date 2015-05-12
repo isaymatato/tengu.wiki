@@ -49,7 +49,7 @@ Modifies the source array, and returns the modified array.<br>
 
 **T.appendArray(a,b)**<br>
 Appends array *b* to array *a*.<br>
-Modifies and returns array *a*.<br>
+Returns new length of *a* (int).<br>
 
 **T.stringReplaceAll(source,str1, str2)**<br>
 Replaces all instances of str1 with str2 in source string (returns new string).<br>
